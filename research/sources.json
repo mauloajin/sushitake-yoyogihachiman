@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "鮨武 代々木八幡店｜omakase sushi",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:30-13:45, 17:00-22:00",
+      "月曜日の営業時間": "16:00-22:00",
+      "火曜日の営業時間": "16:00-22:00",
+      "水曜日の営業時間": "",
+      "木曜日の営業時間": "16:00-22:00",
+      "金曜日の営業時間": "16:00-22:00",
+      "土曜日の営業時間": "11:30-13:45, 17:00-22:00"
+    },
+    "source": "https://www.google.com/maps?cid=749317662093277061",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "鮨武 代々木八幡店｜omakase sushi"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=749317662093277061",
+    "https://sushitaketokyo.com/hachiman/",
+    "https://tabelog.com/tokyo/A1318/A131810/13308136/",
+    "https://www.tablecheck.com/ja/sushitake-hachiman/reserve/message",
+    "https://www.instagram.com/sushitake_hachiman/"
+  ],
+  "photoSource": {
+    "folder": "1BKh5rUsYiw41x1MQTwHds4_vjd8wepBr",
+    "hero": {
+      "driveId": "12UzB8djfF32Vw0dyzdoWSs7fjlXtMkbr",
+      "title": "鮨武 代々木八幡店_魚介の仕込み.jpg",
+      "width": 1400,
+      "height": 934
+    },
+    "detail": {
+      "driveId": "1YAy6JusaZPpli9bERgVNlOc37gHIMV49",
+      "title": "鮨武 代々木八幡店_通りから見た外観.jpg",
+      "width": 1400,
+      "height": 934
+    }
+  },
+  "omissions": [
+    "単品のみ9800円最低利用額は公式TableCheck現行条件を親が必要なら反映。今回本文はコース料金を公式現行と照合。系列上原本店のコース・予約先を転用しない。"
+  ]
+}
